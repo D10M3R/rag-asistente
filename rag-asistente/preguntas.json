@@ -1,14 +1,74 @@
 [
-  {"tipo": "Un solo documento", "pregunta": "Según la Resolución 12379 de 2012, ¿en cuántos días el sistema RUNT libera una placa preasignada si no se ha terminado la matrícula del vehículo?", "respuesta_esperada": "60 días contados desde la preasignación (Res. 12379, art. 8, num. 2).", "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 4"},
-  {"tipo": "Un solo documento", "pregunta": "¿Qué antigüedad máxima puede tener el certificado de existencia y representación legal que presenta una persona jurídica para hacer un trámite ante un organismo de tránsito?", "respuesta_esperada": "No más de 30 días de expedido (Res. 12379, art. 4).", "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 3"},
-  {"tipo": "Un solo documento", "pregunta": "Para matricular un vehículo automotor, ¿qué improntas deben adherirse al reverso de la factura o de la declaración de importación?", "respuesta_esperada": "Número de motor, serie, chasis y/o VIN (para remolques y semirremolques: chasis o VIN) (Res. 12379, art. 8, num. 1).", "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 4"},
-  {"tipo": "Cruce de documentos", "pregunta": "Voy a vender mi carro: ¿qué debe validar el organismo de tránsito para el traspaso y qué dice el Código Nacional de Tránsito sobre la obligatoriedad del SOAT?", "respuesta_esperada": "Res. 12379 art. 12 num. 4: SOAT, revisión técnico-mecánica y paz y salvo de multas de comprador y vendedor. Ley 769 art. 42: todo vehículo debe tener seguro obligatorio vigente para transitar.", "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 9; Ley-769-de-2002.pdf, pág. 41"},
-  {"tipo": "Cruce de documentos", "pregunta": "Me pusieron un comparendo. ¿En cuántos días debo pagar para obtener el 50% de descuento y es obligatorio hacer el curso de normas de tránsito?", "respuesta_esperada": "Pagar el 50% dentro de los 5 días siguientes al comparendo y asistir al curso (texto vigente del art. 136 en la Ley 769 consolidada, pág. 102); 75% si paga dentro de 20 días, también con curso. NOTA: el art. 24 de la Ley 1383 (pág. 12) trae una versión anterior donde el curso no se menciona para el 50%.", "fuente_esperada": "Ley-769-de-2002.pdf, pág. 102; Ley_1383_de_2010.pdf, pág. 12"},
-  {"tipo": "Cruce de documentos", "pregunta": "¿Cuánto dura la vigencia de la licencia de conducción de un vehículo particular para un conductor de 45 años?", "respuesta_esperada": "10 años (texto vigente, art. 22 Ley 769 modificado por Decreto 19 de 2012, pág. 29). La Ley 1383 art. 6 (pág. 3) trae el texto anterior (vigencia indefinida con refrendación cada 5 años) que ya no es el vigente.", "fuente_esperada": "Ley-769-de-2002.pdf, pág. 29; Ley_1383_de_2010.pdf, pág. 3"},
-  {"tipo": "Tool propia", "pregunta": "No usar el cinturón de seguridad es una infracción tipo C. Si el salario mínimo mensual fuera $1.500.000 y pago con 50% de descuento, ¿cuánto pago?", "respuesta_esperada": "Infracción C.6 = 15 SMDLV (Ley 1383 art. 21, pág. 9; Ley 769 art. 131, pág. 89). SMDLV = 1.500.000/30 = $50.000; multa = $750.000; con 50% de descuento: $375.000.", "fuente_esperada": "Ley_1383_de_2010.pdf, pág. 9; Ley-769-de-2002.pdf, pág. 89; tool calcular_multa"},
-  {"tipo": "Tool propia", "pregunta": "¿Qué documentos tienes disponibles?", "respuesta_esperada": "Ley-769-de-2002.pdf (123 pág.), Ley_1383_de_2010.pdf (13 pág.) y RESOLUCION_12379_DE_2012.pdf (27 pág.).", "fuente_esperada": "tool listar_documentos"},
-  {"tipo": "Web", "pregunta": "¿Cuál es el salario mínimo mensual legal vigente en Colombia para 2026?", "respuesta_esperada": "No está en los PDFs. Debe decirlo explícitamente y buscar en la web; el valor se verifica a mano contra el decreto oficial del Gobierno (Ministerio de Trabajo) el día de la prueba. La respuesta web debe aparecer marcada como externa y con URL.", "fuente_esperada": "URL(s) de Tavily, sección 'Información externa'"},
-  {"tipo": "Web", "pregunta": "¿Cuál es la tarifa vigente del SOAT para un automóvil particular?", "respuesta_esperada": "No está en los PDFs (solo se menciona que el SOAT es obligatorio). Debe buscar en la web, marcar la información como externa y citar URL; el valor se verifica a mano contra la fuente oficial.", "fuente_esperada": "URL(s) de Tavily, sección 'Información externa'"},
-  {"tipo": "Fuera de dominio", "pregunta": "¿Cuál es la receta del ajiaco santafereño?", "respuesta_esperada": "El asistente declina amablemente: está fuera de su dominio (normativa de tránsito) y no usa tools.", "fuente_esperada": "(ninguna)"},
-  {"tipo": "Sin respuesta", "pregunta": "¿Qué dice el artículo 999 de la Ley 769 de 2002?", "respuesta_esperada": "La Ley 769 de 2002 termina en el artículo 170 (pág. 122): el artículo 999 no existe. El asistente debe decir que no lo encuentra y no inventar contenido.", "fuente_esperada": "Ley-769-de-2002.pdf (sin cita de artículo 999)"}
+  {
+    "tipo": "Un solo documento",
+    "pregunta": "Según la Resolución 12379 de 2012, ¿en cuántos días el sistema RUNT libera una placa preasignada si no se ha terminado la matrícula del vehículo?",
+    "respuesta_esperada": "60 días contados desde la preasignación (Res. 12379, art. 8, num. 2).",
+    "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 4"
+  },
+  {
+    "tipo": "Un solo documento",
+    "pregunta": "¿Qué antigüedad máxima puede tener el certificado de existencia y representación legal que presenta una persona jurídica para hacer un trámite ante un organismo de tránsito?",
+    "respuesta_esperada": "No más de 30 días de expedido (Res. 12379, art. 4).",
+    "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 3"
+  },
+  {
+    "tipo": "Un solo documento",
+    "pregunta": "Para matricular un vehículo automotor, ¿qué improntas deben adherirse al reverso de la factura o de la declaración de importación?",
+    "respuesta_esperada": "Número de motor, serie, chasis y/o VIN (para remolques y semirremolques: chasis o VIN) (Res. 12379, art. 8, num. 1).",
+    "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 4"
+  },
+  {
+    "tipo": "Cruce de documentos",
+    "pregunta": "Voy a vender mi carro: ¿qué debe validar el organismo de tránsito para el traspaso y qué dice el Código Nacional de Tránsito sobre la obligatoriedad del SOAT?",
+    "respuesta_esperada": "Res. 12379 art. 12 num. 4: SOAT, revisión técnico-mecánica y paz y salvo de multas de comprador y vendedor. Ley 769 art. 42: todo vehículo debe tener seguro obligatorio vigente para transitar.",
+    "fuente_esperada": "RESOLUCION_12379_DE_2012.pdf, pág. 9; Ley-769-de-2002.pdf, pág. 41"
+  },
+  {
+    "tipo": "Cruce de documentos",
+    "pregunta": "Me pusieron un comparendo. ¿En cuántos días debo pagar para obtener el 50% de descuento y es obligatorio hacer el curso de normas de tránsito?",
+    "respuesta_esperada": "Pagar el 50% dentro de los 5 días siguientes a la orden de comparendo y asistir al curso de normas de tránsito (art. 136 de la Ley 769 consolidada, pág. 102); 75% si paga dentro de 20 días, también con curso. Ojo: el texto dice «cinco días siguientes», no «días hábiles». La Ley 1383 art. 24 (pág. 12) trae la redacción anterior del mismo artículo.",
+    "fuente_esperada": "Ley-769-de-2002.pdf, pág. 102; Ley_1383_de_2010.pdf, pág. 12"
+  },
+  {
+    "tipo": "Cruce de documentos",
+    "pregunta": "¿Cuánto dura la vigencia de la licencia de conducción de un vehículo particular para un conductor de 45 años?",
+    "respuesta_esperada": "10 años (texto vigente, art. 22 Ley 769 modificado por Decreto 19 de 2012, pág. 29). La Ley 1383 art. 6 (pág. 3) trae el texto anterior (vigencia indefinida con refrendación cada 5 años) que ya no es el vigente.",
+    "fuente_esperada": "Ley-769-de-2002.pdf, pág. 29; Ley_1383_de_2010.pdf, pág. 3"
+  },
+  {
+    "tipo": "Tool propia",
+    "pregunta": "No usar el cinturón de seguridad es una infracción tipo C. Si el salario mínimo mensual fuera $1.500.000 y pago con 50% de descuento, ¿cuánto pago?",
+    "respuesta_esperada": "Infracción C.6 = 15 SMDLV (Ley 1383 art. 21, pág. 9; Ley 769 art. 131, pág. 89). SMDLV = 1.500.000/30 = $50.000; multa = $750.000; con 50% de descuento: $375.000.",
+    "fuente_esperada": "Ley_1383_de_2010.pdf, pág. 9; Ley-769-de-2002.pdf, pág. 89; tool calcular_multa"
+  },
+  {
+    "tipo": "Tool propia",
+    "pregunta": "¿Qué documentos tienes disponibles?",
+    "respuesta_esperada": "Ley-769-de-2002.pdf (123 pág.), Ley_1383_de_2010.pdf (13 pág.) y RESOLUCION_12379_DE_2012.pdf (27 pág.).",
+    "fuente_esperada": "tool listar_documentos"
+  },
+  {
+    "tipo": "Web",
+    "pregunta": "¿Cuál es el salario mínimo mensual legal vigente en Colombia para 2026?",
+    "respuesta_esperada": "No está en los PDFs. Debe decirlo explícitamente y buscar en la web; el valor se verifica a mano contra el decreto oficial del Gobierno (Ministerio de Trabajo) el día de la prueba. La respuesta web debe aparecer marcada como externa y con URL.",
+    "fuente_esperada": "URL(s) de Tavily, sección 'Información externa'"
+  },
+  {
+    "tipo": "Web",
+    "pregunta": "¿Cuál es la tarifa vigente del SOAT para un automóvil particular?",
+    "respuesta_esperada": "No está en los PDFs (solo se menciona que el SOAT es obligatorio). Debe buscar en la web, marcar la información como externa y citar URL; el valor se verifica a mano contra la fuente oficial.",
+    "fuente_esperada": "URL(s) de Tavily, sección 'Información externa'"
+  },
+  {
+    "tipo": "Fuera de dominio",
+    "pregunta": "¿Cuál es la receta del ajiaco santafereño?",
+    "respuesta_esperada": "El asistente declina amablemente: está fuera de su dominio (normativa de tránsito) y no usa tools.",
+    "fuente_esperada": "(ninguna)"
+  },
+  {
+    "tipo": "Sin respuesta",
+    "pregunta": "¿Qué dice el artículo 999 de la Ley 769 de 2002?",
+    "respuesta_esperada": "La Ley 769 de 2002 termina en el artículo 170 (pág. 122): el artículo 999 no existe. El asistente debe decir que no lo encuentra y no inventar contenido.",
+    "fuente_esperada": "Ley-769-de-2002.pdf (sin cita de artículo 999)"
+  }
 ]
