@@ -1,0 +1,10 @@
+python-dotenv
+pypdf
+chromadb
+sentence-transformers
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+langchain-tavily
