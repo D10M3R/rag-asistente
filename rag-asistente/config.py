@@ -16,7 +16,7 @@ CHUNK_OVERLAP = 150    # 15 %: evita perder frases que quedan en el borde entre 
 
 # Modelos
 EMBEDDING_MODEL = "intfloat/multilingual-e5-small"   # multilingüe, 512 tokens, local y gratuito
-LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.3-70b-versatile")  # Groq
+LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-120b")  # Groq
 
 # Identidad del asistente (requisito 1 del prompt)
 ASISTENTE_NOMBRE = "Lex"
